@@ -16,7 +16,7 @@ FetchContent_MakeAvailable(raylib)
 
 
 
-add_executable(chip8 src/main.cpp)
+add_executable(chip8 src/main.cpp src/chip8.cpp)
 
 target_link_libraries(chip8 PRIVATE raylib)
 
