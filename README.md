@@ -2,8 +2,11 @@
 
 A CHIP-8 emulator written in C++20. It uses raylib for the window, drawing and input.
 
-<!-- TODO: replace the line below with a Tetris screenshot, e.g. ![Tetris](path/to/screenshot.png) -->
-*(Tetris screenshot goes here)*
+![Tetris running in the emulator](docs/tetris.gif)
+
+| Pong | IBM logo |
+|---|---|
+| ![Pong running in the emulator](docs/pong.gif) | ![The IBM logo ROM](docs/ibm-logo.png) |
 
 ## Build and run
 
